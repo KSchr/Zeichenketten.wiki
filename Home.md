@@ -1,6 +1,6 @@
 Welcome to the Zeichenketten wiki!
 
-Ok   
+Ok
 Das ist ja witzig!
 
 Absolut...
